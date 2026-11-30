@@ -51,5 +51,6 @@ A family of sites that take public datasets, clean them up, and serve them as do
 * [newsanalysis.com](https://newsanalysis.com) pulls in live news from around the world and adds AI summaries, sentiment, political bias, and the people and places mentioned.
 * [talkingpoints.net](https://talkingpoints.net) collects debate notes on political topics.
 * [scipioniccircle.org](https://scipioniccircle.org) is a handbook with four models for building deliberate relationships.
+* [akesisapp.com](https://akesisapp.com) is Askesis, my daily habit tracker. A Windows tray app nudges me into a focus block each morning and runs a timer for each habit, and it pairs with Freedom to block distractions. It runs on Cloudflare Workers and is private to me.
 
 More about me at [eric.ness.net](https://eric.ness.net).
